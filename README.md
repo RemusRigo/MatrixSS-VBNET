@@ -1,16 +1,17 @@
 # Matrix ScreenSaver
 Matrix ScreenSaver: another Matrix "digital rain" screensaver
 
+![Screenshot](https://github.com/RemusRigo/MatrixScreenSaver-VB.NET/blob/main/Screenshots/Screenshot.png)
 
 
-## Author
+## 👤 Author
 
 * [@remusrigo](https://github.com/RemusRigo)
 * [@remusrigo](https://sourceforge.net/u/remusrigo/profile)
 
 
 
-## Features
+## ✨ Features
 
 * Classic Matrix "digital rain": falling columns of characters with a bright head and a fading trail
 * Message column in the center of the screen
@@ -21,13 +22,13 @@ Matrix ScreenSaver: another Matrix "digital rain" screensaver
 
 
 
-## User's Guide
+## ⚙️ User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and settings.
+See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation and settings.
 
 
 
-## Statistics
+## 🛠️ Statistics
 
 ![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
 ![.NET4.8](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
@@ -40,8 +41,10 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 
 
 
-## Roadmap
+## 🗺️ Roadmap
 
+* 2026-11-06: Add: Screenshot
+* 2026-10-18: Upd: minor registry/link
 * 2026-09-27: Add: Implement 3 colors (RGB)
 * 2026-09-27: Add: Config: select char set
 * 2026-09-27: Add: Preview

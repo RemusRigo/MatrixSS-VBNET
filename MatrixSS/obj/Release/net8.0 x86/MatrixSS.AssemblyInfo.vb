@@ -15,7 +15,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("MatrixSS"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Release"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+324cffe19b219e36e94cfce2249257bb2ea69305"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+261f70bbf59f1c9e4cb7313a69a2ce5645d25f17"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("MatrixSS"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("MatrixSS"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _
