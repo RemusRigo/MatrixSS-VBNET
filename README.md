@@ -30,19 +30,23 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 
 ## 🛠️ Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
-![.NET4.8](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
-![.NET8.0](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
-![.NET10.0](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+<br>
+![RUNTIME](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
+![RUNTIME](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
+![RUNTIME](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
 ![status](https://img.shields.io/badge/status-completed-brightgreen) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/MatrixScreenSaver-VB.NET/total)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/MatrixScreenSaver-VB.NET/total)
 
 
 
 ## 🗺️ Roadmap
 
+* 2026-11-27: Fix: IDE error for multiple frameworks
 * 2026-11-06: Add: Screenshot
 * 2026-10-18: Upd: minor registry/link
 * 2026-09-27: Add: Implement 3 colors (RGB)
