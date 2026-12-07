@@ -10,14 +10,17 @@ Each release contains one folder per framework and architecture:
 
 |Folder|Target Framework|Architecture|Required Runtime|
 |-|-|-|-|
+|`net4.8 x64`|.NET Framework 4.8|64-bit|[.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) (included in Windows 10/11)|
+|`net4.8 x86`|.NET Framework 4.8|32-bit|[.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) (included in Windows 10/11)|
 |`net8.0 x64`|.NET 8.0|64-bit|[.NET 8.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)|
 |`net8.0 x86`|.NET 8.0|32-bit|[.NET 8.0 Desktop Runtime (x86)](https://dotnet.microsoft.com/download/dotnet/8.0)|
 |`net10.0 x64`|.NET 10.0|64-bit|[.NET 10.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)|
 |`net10.0 x86`|.NET 10.0|32-bit|[.NET 10.0 Desktop Runtime (x86)](https://dotnet.microsoft.com/download/dotnet/10.0)|
 
-> **Which one do I need?** On 64-bit Windows 10/11, use **x64**. Pick the .NET version whose
-> **Desktop Runtime** you already have installed, or install one from the links above.
-> The plain ".NET Runtime" is not enough; the screensaver needs the **Desktop** Runtime.
+> **Which one do I need?** On 64-bit Windows 10/11, use **x64**. The **net4.8** build runs without
+> installing anything. For the .NET 8.0/10.0 builds, pick the version whose **Desktop Runtime** you
+> already have installed, or install one from the links above.
+> The plain ".NET Runtime" is not enough; those builds need the **Desktop** Runtime.
 
 To check which runtimes are installed, open a command prompt and run:
 
@@ -34,11 +37,9 @@ Look for a `Microsoft.WindowsDesktop.App 8.x` or `10.x` line.
 1. Download and extract the folder that matches your system (see the table above), e.g. `net8.0 x64`.
 2. Copy the **whole folder** to a permanent location, for example:
    `D:\My Apps\Matrix ScreenSaver\`
-   The folder must contain all 4 files; the screensaver won't start if any of them is missing:
-   * `MatrixSS.scr`
-   * `MatrixSS.dll`
-   * `MatrixSS.deps.json`
-   * `MatrixSS.runtimeconfig.json`
+   The folder must contain all of its files; the screensaver won't start if any of them is missing:
+   * `net4.8` folders: `MatrixSS.scr`, `MatrixSS.scr.config`
+   * `net8.0` / `net10.0` folders: `MatrixSS.scr`, `MatrixSS.dll`, `MatrixSS.deps.json`, `MatrixSS.runtimeconfig.json`
 3. Right-click `MatrixSS.scr` and choose **Install**.
    The Windows **Screen Saver Settings** dialog opens with *MatrixSS* selected.
 4. Set the **Wait** time and click **OK**.
